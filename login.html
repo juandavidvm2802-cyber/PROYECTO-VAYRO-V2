@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Acceso · VAYRO</title><link rel="icon" href="IMG/logo-vayro.svg"><link rel="stylesheet" href="CSS/estilo.css"></head><body data-page="login">
+<div class="login"><a href="index.html"><img src="IMG/logo-vayro.svg" alt="VAYRO"></a><h1>Bienvenido a VAYRO</h1><p class="mu">Gestor de turnos y comisiones</p>
+<div class="card"><div class="sw"><button id="t1" class="on" onclick="modo(1)">Entrar</button><button id="t2" onclick="modo(2)">Crear cuenta</button></div>
+<div id="rn" style="display:none"><label>Nombre</label><input id="n" autocomplete="name"></div>
+<label>Correo</label><input id="e" type="email" value="admin@vayro.co" autocomplete="email"><label>Contraseña</label><input id="p" type="password" value="admin123" autocomplete="current-password">
+<p class="err" id="er"></p><button class="btn" style="width:100%" id="ok" onclick="enviar()">Entrar</button>
+<div class="or">o</div><div id="g-btn"></div></div>
+<p class="mu" style="font-size:13px;margin-top:16px">Demo: admin@vayro.co / admin123 · laura@vayro.co / laura123 · cliente@vayro.co / cliente123</p><p><a class="btn g" href="index.html">← Volver al inicio</a></p></div>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script src="JS/app.js"></script></body></html>
